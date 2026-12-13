@@ -1,0 +1,58 @@
+/* 星尘绘图师 — page chrome only. The game itself is drawn on the canvas. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #04060f;
+  color: #dfeaff;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 10px;
+  background:
+    radial-gradient(900px 480px at 18% 8%, rgba(58, 92, 190, 0.18), transparent 60%),
+    radial-gradient(820px 520px at 84% 92%, rgba(112, 52, 160, 0.16), transparent 60%),
+    #04060f;
+}
+
+canvas#game {
+  width: min(96vw, 1280px);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border: 1px solid rgba(127, 212, 255, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 0 44px rgba(64, 120, 220, 0.28), 0 18px 50px rgba(0, 0, 0, 0.55);
+  background: #04060f;
+}
+
+.hint {
+  margin: 0;
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  color: #8fa3c8;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .stage {
+    padding: 8px 4px;
+  }
+
+  .hint {
+    font-size: 11px;
+    letter-spacing: 0.03em;
+  }
+}
