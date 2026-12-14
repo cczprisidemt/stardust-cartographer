@@ -1,5 +1,7 @@
 # 星尘绘图师 · Stardust Cartographer
 
+**▶ [Play online](https://cczprisidemt.github.io/stardust-cartographer/game/)** — runs in your browser, no install.
+
 A dependency-free HTML5 space-exploration game. You are a cartographer charting an unmapped sector: hop between procedurally generated star systems, spend fuel and days wisely, survive random events, recover **3 star fragments**, and reach the beacon before your resources run out.
 
 ![Star map](screenshots/2-map.jpg)
